@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "mcp__web-search-prime__web_search_prime",
+      "mcp__web-reader__webReader",
+      "Bash(python3 -c \"import pptx; print\\(pptx.__version__\\)\" 2>&1 || echo \"NOT_INSTALLED\")",
+      "Bash(pip3 install:*)",
+      "Bash(ls /Users/xhyan/project/agent-storage/docs/diagrams/*.excalidraw)"
+    ]
+  },
+  "mcpServers": {
+    "Excalidraw": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "excalidraw-mcp"
+      ]
+    }
+  }
+}
