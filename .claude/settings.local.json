@@ -6,7 +6,10 @@
       "mcp__web-reader__webReader",
       "Bash(python3 -c \"import pptx; print\\(pptx.__version__\\)\" 2>&1 || echo \"NOT_INSTALLED\")",
       "Bash(pip3 install:*)",
-      "Bash(ls /Users/xhyan/project/agent-storage/docs/diagrams/*.excalidraw)"
+      "Bash(ls /Users/xhyan/project/agent-storage/docs/diagrams/*.excalidraw)",
+      "mcp__zread__get_repo_structure",
+      "mcp__zread__read_file",
+      "mcp__zread__search_doc"
     ]
   },
   "mcpServers": {

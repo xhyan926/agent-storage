@@ -11,6 +11,7 @@ Agent Storage / Agent Filesystem 调研与实验项目。
 | [docs/openviking-plugin-deep-dive.md](docs/openviking-plugin-deep-dive.md) | OpenViking 插件详细实现机制（源码级分析） |
 | [docs/opencode-openclaw-route3-integration.md](docs/opencode-openclaw-route3-integration.md) | OpenCode & OpenClaw 与路线三的结合分析 |
 | [docs/architecture/landscape.md](docs/architecture/landscape.md) | 架构全景图（ASCII 可视化） |
+| [docs/implementation-plan.md](docs/implementation-plan.md) | AI Storage Service 实施计划（基于 OpenViking 二次开发） |
 
 ## 流程图（Excalidraw）
 
@@ -24,3 +25,4 @@ Agent Storage / Agent Filesystem 调研与实验项目。
 | [04-hybrid-storage-architecture.excalidraw](docs/diagrams/04-hybrid-storage-architecture.excalidraw) | 混合存储架构对比（向量+文件系统 / 向量+图 / 向量+SQL 三种模式） |
 | [05-agentic-rag-flow.excalidraw](docs/diagrams/05-agentic-rag-flow.excalidraw) | Agentic RAG 流程（决策 → 查询改写 → 多路检索 → 结果评估 → 可迭代补充检索 → 综合） |
 | [06-opencode-integration-options-comparison.excalidraw](docs/diagrams/06-opencode-integration-options-comparison.excalidraw) | OpenCode 接入路线三方案对比（MCP 桥接 / Fork+嵌入 / 自建 MCP Server） |
+| [07-ai-storage-overall-architecture.excalidraw](docs/diagrams/07-ai-storage-overall-architecture.excalidraw) | AI Storage Service 整体架构图（四层：Agent 框架 → API Gateway → OpenViking Core → 自有存储） |
