@@ -26,3 +26,4 @@ Agent Storage / Agent Filesystem 调研与实验项目。
 | [05-agentic-rag-flow.excalidraw](docs/diagrams/05-agentic-rag-flow.excalidraw) | Agentic RAG 流程（决策 → 查询改写 → 多路检索 → 结果评估 → 可迭代补充检索 → 综合） |
 | [06-opencode-integration-options-comparison.excalidraw](docs/diagrams/06-opencode-integration-options-comparison.excalidraw) | OpenCode 接入路线三方案对比（MCP 桥接 / Fork+嵌入 / 自建 MCP Server） |
 | [07-ai-storage-overall-architecture.excalidraw](docs/diagrams/07-ai-storage-overall-architecture.excalidraw) | AI Storage Service 整体架构图（四层：Agent 框架 → API Gateway → OpenViking Core → 自有存储） |
+| [08-agent-openviking-llm-full-interaction.excalidraw](docs/diagrams/08-agent-openviking-llm-full-interaction.excalidraw) | Agent + OpenViking + LLM 全链路交互时序图（四阶段：初始化 → 推理 → 追加 → 压缩） |
